@@ -21,7 +21,7 @@ excel = ["xlsxwriter", "openpyxl"]
 # Process-model fitting and plots (mfgkit.dynamics); the models need numpy only.
 dynamics = ["scipy", "plotly"]
 all = ["mfgkit[aspen,sql,graph,excel,dynamics]"]
-dev = ["mfgkit[graph,excel,dynamics]", "pytest", "ipykernel"]
+dev = ["mfgkit[graph,excel,dynamics]", "pytest", "ipykernel", "ipywidgets", "nbformat>=4.2.0"]
 
 [build-system]
 requires = ["setuptools>=68"]
